@@ -1,0 +1,144 @@
+{
+  "id": "chance",
+  "title": "Chance",
+  "audience": "Maths and statistics, roughly ages 14 to 18",
+  "blurb": "Six questions on coins, dice and lotteries. Intuitions about randomness are strong, widely shared, and often wrong even after a probability course.",
+  "sources": [
+    "Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124-1131.",
+    "Lecoutre, M.-P. (1992). Cognitive models and problem spaces in \"purely random\" situations. Educational Studies in Mathematics, 23(6), 557-568."
+  ],
+  "misconceptions": {
+    "due": {
+      "name": "It is due",
+      "belief": "After a run of one outcome, the other outcome becomes more likely, because chance has to even things out.",
+      "tempting": "In the long run the proportions do settle down, and it feels as if something must be steering them there. A streak looks like a debt that the next few tries have to repay.",
+      "actually": "A coin or a die has no memory. Every flip of a fair coin is 50/50 whatever came before. Proportions even out because a streak of five becomes a tiny fraction of thousands of later flips, not because later flips lean the other way.",
+      "source": "Tversky & Kahneman (1974), the gambler's fallacy",
+      "experiment": "streaks",
+      "check": {
+        "stem": "A couple has three daughters and is expecting a fourth child. Treat each birth as an independent 50/50 event. The chance that the fourth child is a boy is",
+        "options": [
+          { "text": "more than one half, since a boy is due.", "feedback": "Earlier births do not change this one. Under the 50/50 assumption, each birth is independent." },
+          { "text": "one half.", "correct": true, "feedback": "Yes. Independent events do not remember the earlier results." },
+          { "text": "less than one half, since this family has girls.", "feedback": "The question tells you to treat births as independent 50/50 events, so the earlier results carry no information." }
+        ]
+      }
+    },
+    "fifty-fifty": {
+      "name": "It is all chance, so everything is equally likely",
+      "belief": "If something is random, every result you can name has the same chance. Two possible results means 50/50.",
+      "tempting": "Coins and single dice really do have equally likely outcomes, and they are the examples everybody learns first. The step from 'random' to 'equal' is easy to make without noticing.",
+      "actually": "Outcomes are equally likely only when each can happen in the same number of equally likely ways. Count the ways. A bag with 3 red and 1 blue counter gives blue 1 time in 4. Two dice show 'a 5 and a 6' in two ways and 'two 6s' in one way.",
+      "source": "Lecoutre (1992), the equiprobability bias",
+      "check": {
+        "stem": "You roll two fair dice and add them. Which total is more likely: 7 or 12?",
+        "options": [
+          { "text": "They are equally likely. It is all luck.", "feedback": "Count the ways. 12 needs a 6 and a 6, one way. 7 can be 1+6, 2+5, 3+4, 4+3, 5+2 or 6+1, six ways." },
+          { "text": "12", "feedback": "12 can only happen one way, 6 and 6. It is the least likely total along with 2." },
+          { "text": "7", "correct": true, "feedback": "Yes. Six of the 36 equally likely pairs add to 7; only one adds to 12." }
+        ]
+      }
+    },
+    "looks-random": {
+      "name": "Random results should look random",
+      "belief": "A mixed-up result is more likely than a patterned one. HTHTTH is a more likely result of six flips than HHHHHH, and 4 17 23 31 38 45 is a better lottery ticket than 1 2 3 4 5 6.",
+      "tempting": "Mixed-looking results as a group really are more common, because there are many more of them. It is easy to slide from 'results like this one' to 'this exact result'.",
+      "actually": "Any one exact sequence of six fair flips has the same chance, 1 in 64. Any one exact set of six lottery numbers has the same chance as any other. A patterned result only stands out because we notice it.",
+      "source": "Tversky & Kahneman (1974), the representativeness heuristic",
+      "check": {
+        "stem": "A fair die is rolled four times. Which exact sequence is more likely: 6, 6, 6, 6 or 2, 5, 1, 4?",
+        "options": [
+          { "text": "2, 5, 1, 4", "feedback": "It looks more typical, but as one exact sequence its chance is 1/6 x 1/6 x 1/6 x 1/6, the same as four sixes." },
+          { "text": "They are equally likely.", "correct": true, "feedback": "Yes. Each exact sequence of four rolls has a chance of 1 in 1296." },
+          { "text": "6, 6, 6, 6", "feedback": "No exact sequence is favoured. Each has a chance of 1 in 1296." }
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "five-heads",
+      "stem": "A fair coin has just landed heads five times in a row. On the next flip,",
+      "answers": [
+        { "text": "tails is more likely.", "m": "due" },
+        { "text": "heads and tails are equally likely.", "correct": true },
+        { "text": "heads is more likely." }
+      ],
+      "reasons": [
+        { "text": "Tails is due. The results have to even out.", "m": "due" },
+        { "text": "The coin is on a streak.", "note": "For a fair coin there are no streaks to be on. A run of five heads tells you nothing about the sixth flip." },
+        { "text": "The coin has no memory. Each flip is 50/50 whatever came before.", "correct": true }
+      ]
+    },
+    {
+      "id": "no-six",
+      "stem": "A fair die has been rolled 12 times without a single six. The chance of a six on the next roll is",
+      "answers": [
+        { "text": "exactly 1/6.", "correct": true },
+        { "text": "more than 1/6.", "m": "due" },
+        { "text": "less than 1/6." }
+      ],
+      "reasons": [
+        { "text": "A six is overdue. In the long run one roll in six has to be a six.", "m": "due" },
+        { "text": "The die is the same on every roll. Earlier rolls cannot change this one.", "correct": true },
+        { "text": "This die clearly does not like sixes.", "note": "The question says the die is fair. Twelve rolls without a six happens about 11 times in 100 with a fair die, so it is not good evidence of a faulty one." }
+      ]
+    },
+    {
+      "id": "two-dice",
+      "stem": "Two fair dice are rolled. Which result is more likely: one die shows 5 and the other shows 6, or both dice show 6?",
+      "answers": [
+        { "text": "They are equally likely.", "m": "fifty-fifty" },
+        { "text": "Both showing 6 is more likely." },
+        { "text": "A 5 and a 6 is more likely.", "correct": true }
+      ],
+      "reasons": [
+        { "text": "Each is just one possible result, and it is all chance, so they are equally likely.", "m": "fifty-fifty" },
+        { "text": "A 5 and a 6 can happen in two ways (5 then 6, or 6 then 5). Two 6s can happen in only one way.", "correct": true },
+        { "text": "Two different numbers look more random than a double, and random-looking results come up more.", "m": "looks-random" }
+      ]
+    },
+    {
+      "id": "bag",
+      "stem": "A bag holds 3 red counters and 1 blue counter. You take one out without looking. The chance that it is blue is",
+      "answers": [
+        { "text": "1/2", "m": "fifty-fifty" },
+        { "text": "1/3", "note": "1 to 3 compares blue with red. The chance compares blue with all the counters: 1 out of 4." },
+        { "text": "1/4", "correct": true }
+      ],
+      "reasons": [
+        { "text": "There are 4 equally likely counters and one of them is blue.", "correct": true },
+        { "text": "There are two colours, so it is one or the other: 50/50.", "m": "fifty-fifty" },
+        { "text": "There is 1 blue compared with 3 red.", "note": "That is the ratio of blue to red. A probability counts the blue counter against every counter in the bag, which is 4." }
+      ]
+    },
+    {
+      "id": "sequences",
+      "stem": "A fair coin is flipped six times. Which exact sequence is more likely: H T H T T H or H H H H H H?",
+      "answers": [
+        { "text": "H T H T T H", "m": "looks-random" },
+        { "text": "H H H H H H" },
+        { "text": "They are equally likely.", "correct": true }
+      ],
+      "reasons": [
+        { "text": "A mixed sequence looks like what random flipping produces.", "m": "looks-random" },
+        { "text": "With chance anything can happen, so every result is always equally likely.", "m": "fifty-fifty" },
+        { "text": "Each exact sequence of six flips has the same chance: 1/2 multiplied six times, which is 1/64.", "correct": true }
+      ]
+    },
+    {
+      "id": "lottery",
+      "stem": "In a lottery, six numbers are drawn from 1 to 49. Compare a ticket with 1, 2, 3, 4, 5, 6 and a ticket with 4, 17, 23, 31, 38, 45. Which is more likely to match the draw?",
+      "answers": [
+        { "text": "They have the same chance.", "correct": true },
+        { "text": "The ticket with 4, 17, 23, 31, 38, 45.", "m": "looks-random" },
+        { "text": "The ticket with 1, 2, 3, 4, 5, 6." }
+      ],
+      "reasons": [
+        { "text": "Six numbers in a row almost never come up.", "m": "looks-random" },
+        { "text": "Every specific set of six numbers is exactly as likely as any other.", "correct": true },
+        { "text": "A pattern has not come up for a long time, so one is due.", "m": "due" }
+      ]
+    }
+  ]
+}

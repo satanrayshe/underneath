@@ -1,0 +1,161 @@
+{
+  "id": "decimals",
+  "title": "Fractions and decimals",
+  "audience": "Maths, roughly ages 10 to 14",
+  "blurb": "Six questions on comparing and calculating with fractions and decimals. Rules learned for whole numbers quietly stop working here, and many students never notice.",
+  "sources": [
+    "Resnick, L. B., Nesher, P., Leonard, F., Magone, M., Omanson, S., & Peled, I. (1989). Conceptual bases of arithmetic errors: The case of decimal fractions. Journal for Research in Mathematics Education, 20(1), 8-27.",
+    "Fischbein, E., Deri, M., Nello, M. S., & Marino, M. S. (1985). The role of implicit models in solving verbal problems in multiplication and division. Journal for Research in Mathematics Education, 16(1), 3-17.",
+    "Ni, Y., & Zhou, Y.-D. (2005). Teaching and learning fraction and rational numbers: The origins and implications of whole number bias. Educational Psychologist, 40(1), 27-52."
+  ],
+  "misconceptions": {
+    "longer-is-larger": {
+      "name": "A longer decimal is a larger number",
+      "belief": "The digits after the decimal point are read as a whole number, so 0.45 beats 0.6 because 45 beats 6.",
+      "tempting": "For whole numbers, more digits always means a bigger number, and that rule has worked for years. It also gives the right answer whenever both decimals happen to have the same number of digits.",
+      "actually": "Each place after the point is worth ten times less than the one before it. Compare the tenths first, then the hundredths. 0.6 is 6 tenths, which is 60 hundredths, and that is more than 45 hundredths.",
+      "source": "Resnick et al. (1989), the 'whole number rule'",
+      "experiment": "decimals",
+      "check": {
+        "stem": "Which number is larger: 0.8 or 0.75?",
+        "options": [
+          { "text": "0.75", "feedback": "75 is more than 8, but these are not whole numbers. 0.8 is 80 hundredths; 0.75 is 75 hundredths." },
+          { "text": "0.8", "correct": true, "feedback": "Yes. 8 tenths is 80 hundredths, which beats 75 hundredths." },
+          { "text": "They are equal.", "feedback": "0.8 is 0.80, and 0.80 is five hundredths more than 0.75." }
+        ]
+      }
+    },
+    "shorter-is-larger": {
+      "name": "A shorter decimal is a larger number",
+      "belief": "More digits after the point means smaller pieces, so the decimal with fewer digits is always the bigger one.",
+      "tempting": "It comes from something true: hundredths are smaller than tenths. It also gives right answers surprisingly often, which is why it survives marking.",
+      "actually": "Smaller pieces do not settle it, because you also have to count how many pieces there are. 0.35 has smaller pieces than 0.3 but it is larger: 35 hundredths against 30 hundredths. Compare place by place instead.",
+      "source": "Resnick et al. (1989), the 'fraction rule'",
+      "experiment": "decimals",
+      "check": {
+        "stem": "Which number is larger: 0.3 or 0.35?",
+        "options": [
+          { "text": "0.3", "feedback": "Shorter is not automatically larger. 0.3 is 30 hundredths; 0.35 is 35 hundredths." },
+          { "text": "They are equal.", "feedback": "0.35 has an extra 5 hundredths on top of 0.30." },
+          { "text": "0.35", "correct": true, "feedback": "Yes. Same tenths, and 0.35 has 5 extra hundredths." }
+        ]
+      }
+    },
+    "multiplying-makes-bigger": {
+      "name": "Multiplying makes bigger, dividing makes smaller",
+      "belief": "Multiplication always gives an answer larger than the number you started with, and division always gives a smaller one.",
+      "tempting": "With whole numbers greater than 1 it is always true, and multiplication is first taught as repeated addition, which can only grow.",
+      "actually": "Multiplying by a number less than 1 takes a part of the amount, so the result shrinks: 8 x 0.5 is half of 8. Dividing by a number less than 1 asks how many of those small pieces fit, so the result grows: 6 / 0.5 asks how many halves are in 6, which is 12.",
+      "source": "Fischbein et al. (1985)",
+      "check": {
+        "stem": "Without calculating exactly: is 24 x 0.9 larger or smaller than 24?",
+        "options": [
+          { "text": "Larger than 24.", "feedback": "0.9 is less than 1, so you are taking nine tenths of 24. That is less than the whole 24." },
+          { "text": "Smaller than 24.", "correct": true, "feedback": "Yes. Nine tenths of 24 is 21.6." },
+          { "text": "Exactly 24.", "feedback": "Only multiplying by exactly 1 leaves a number unchanged." }
+        ]
+      }
+    },
+    "separate-whole-numbers": {
+      "name": "A fraction is two separate whole numbers",
+      "belief": "The top and the bottom of a fraction are handled as independent whole numbers: a bigger bottom means a bigger fraction, and to add fractions you add the tops and add the bottoms.",
+      "tempting": "Every number met before fractions was a single whole number, and whole-number habits are fast and automatic. Adding tops and bottoms also looks tidy and matches how multiplication of fractions works.",
+      "actually": "A fraction is one number. The bottom says how many equal parts the whole is cut into, so a bigger bottom means smaller parts: 1/8 is less than 1/6. Parts of different sizes cannot be counted together, so before adding, rewrite both fractions in the same size of part: 1/2 + 1/3 = 3/6 + 2/6 = 5/6.",
+      "source": "Ni & Zhou (2005), 'whole number bias'",
+      "check": {
+        "stem": "Which is larger: 2/3 or 2/5?",
+        "options": [
+          { "text": "2/5, because 5 is more than 3.", "feedback": "A bigger bottom means the whole is cut into more parts, so each part is smaller. Two fifths is less than two thirds." },
+          { "text": "They are equal, because both have 2 on top.", "feedback": "Both have two parts, but the parts are different sizes. Thirds are bigger than fifths." },
+          { "text": "2/3, because thirds are bigger parts than fifths.", "correct": true, "feedback": "Yes. Same number of parts, bigger parts." }
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "compare-045-06",
+      "stem": "Which number is larger: 0.45 or 0.6?",
+      "answers": [
+        { "text": "0.45", "m": "longer-is-larger" },
+        { "text": "0.6", "correct": true },
+        { "text": "They are equal." }
+      ],
+      "reasons": [
+        { "text": "45 is more than 6.", "m": "longer-is-larger" },
+        { "text": "0.6 has fewer digits, and the decimal with fewer digits is always the larger one.", "m": "shorter-is-larger" },
+        { "text": "0.6 is 6 tenths, which is 60 hundredths. That is more than 45 hundredths.", "correct": true }
+      ]
+    },
+    {
+      "id": "order-three",
+      "stem": "Put these in order from smallest to largest: 0.3, 0.25, 0.125",
+      "answers": [
+        { "text": "0.125, 0.25, 0.3", "correct": true },
+        { "text": "0.3, 0.25, 0.125", "m": "longer-is-larger" },
+        { "text": "0.125, 0.3, 0.25" }
+      ],
+      "reasons": [
+        { "text": "More digits after the point means a bigger number.", "m": "longer-is-larger" },
+        { "text": "Compare the tenths first: 1 tenth, 2 tenths, 3 tenths.", "correct": true },
+        { "text": "More digits after the point means smaller pieces, so the longest decimal is always the smallest.", "m": "shorter-is-larger" }
+      ]
+    },
+    {
+      "id": "times-half",
+      "stem": "Without working it out exactly: 8 x 0.5 is",
+      "answers": [
+        { "text": "larger than 8.", "m": "multiplying-makes-bigger" },
+        { "text": "exactly 8." },
+        { "text": "smaller than 8.", "correct": true }
+      ],
+      "reasons": [
+        { "text": "Multiplying by 0.5 means taking half of 8.", "correct": true },
+        { "text": "Multiplying always makes a number bigger.", "m": "multiplying-makes-bigger" },
+        { "text": "Any sum with a decimal point in it gives a smaller answer.", "note": "The decimal point is not what matters. 8 x 1.5 has a decimal point and is larger than 8. What matters is whether you multiply by more or less than 1." }
+      ]
+    },
+    {
+      "id": "divide-half",
+      "stem": "6 / 0.5 = ?",
+      "answers": [
+        { "text": "3", "m": "multiplying-makes-bigger" },
+        { "text": "12", "correct": true },
+        { "text": "30" }
+      ],
+      "reasons": [
+        { "text": "Dividing always makes a number smaller, so the answer has to be less than 6.", "m": "multiplying-makes-bigger" },
+        { "text": "I remember a rule about moving the decimal point, but I could not say why it works.", "note": "The rule gets answers, but it is not a reason. Try reading 6 / 0.5 as a question: how many halves fit into 6?" },
+        { "text": "It asks how many halves fit into 6. Two fit into every 1, so twelve fit into 6.", "correct": true }
+      ]
+    },
+    {
+      "id": "sixth-eighth",
+      "stem": "Which is larger: 1/6 or 1/8?",
+      "answers": [
+        { "text": "1/8", "m": "separate-whole-numbers" },
+        { "text": "They are the same." , "m": "separate-whole-numbers" },
+        { "text": "1/6", "correct": true }
+      ],
+      "reasons": [
+        { "text": "8 is bigger than 6.", "m": "separate-whole-numbers" },
+        { "text": "Cutting the same whole into 6 parts gives bigger parts than cutting it into 8.", "correct": true },
+        { "text": "Both have 1 on top, so each is one piece.", "m": "separate-whole-numbers" }
+      ]
+    },
+    {
+      "id": "half-plus-third",
+      "stem": "1/2 + 1/3 = ?",
+      "answers": [
+        { "text": "5/6", "correct": true },
+        { "text": "2/5", "m": "separate-whole-numbers" },
+        { "text": "2/3", "m": "separate-whole-numbers" }
+      ],
+      "reasons": [
+        { "text": "Add the tops and add the bottoms.", "m": "separate-whole-numbers" },
+        { "text": "Add the tops and keep the bigger bottom.", "m": "separate-whole-numbers" },
+        { "text": "Halves and thirds are different-sized parts, so rewrite both in sixths first: 3/6 + 2/6.", "correct": true }
+      ]
+    }
+  ]
+}

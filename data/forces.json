@@ -1,0 +1,146 @@
+{
+  "id": "forces",
+  "title": "Forces and motion",
+  "audience": "Physics, roughly ages 14 to 17",
+  "blurb": "Six questions on pushes, falling and collisions. These are the ideas students most often get right on tests while still believing something else.",
+  "sources": [
+    "Clement, J. (1982). Students' preconceptions in introductory mechanics. American Journal of Physics, 50(1), 66-71.",
+    "Halloun, I. A., & Hestenes, D. (1985). Common sense concepts about motion. American Journal of Physics, 53(11), 1056-1065.",
+    "Hestenes, D., Wells, M., & Swackhamer, G. (1992). Force Concept Inventory. The Physics Teacher, 30(3), 141-158."
+  ],
+  "misconceptions": {
+    "motion-needs-force": {
+      "name": "Motion needs a force",
+      "belief": "If something is moving, a force must be acting on it in the direction it moves. A throw or a hit puts a force into the object, and the object slows down as that force runs out.",
+      "tempting": "Everything you push on Earth stops when you stop pushing: a trolley, a bicycle, a book on a table. What you never see is the friction doing the stopping, so it feels as if motion itself uses something up.",
+      "actually": "A force is needed to change motion, not to keep it going. Once the hand or the stick lets go, its force is over. With no force acting, an object keeps the velocity it has. A thrown ball slows on the way up because gravity pulls it down the whole time, not because an upward force is fading.",
+      "source": "Clement (1982); Halloun & Hestenes (1985)",
+      "experiment": "puck",
+      "check": {
+        "stem": "A space probe far from any star or planet switches its engine off. What happens to its motion?",
+        "options": [
+          { "text": "It gradually slows down and stops.", "feedback": "There is nothing out there to slow it down. Slowing down is a change in motion, and a change needs a force." },
+          { "text": "It keeps moving in a straight line at the same speed.", "correct": true, "feedback": "Yes. No force, no change in velocity. Nothing has to keep pushing it." },
+          { "text": "It stops straight away.", "feedback": "Stopping would be a large change in motion, which would need a large force. With the engine off there is none." }
+        ]
+      }
+    },
+    "heavier-falls-faster": {
+      "name": "Heavier things fall faster",
+      "belief": "A heavier object is pulled down harder, so it drops faster and lands first, with or without air.",
+      "tempting": "A stone does beat a leaf to the ground. But that race is decided by air resistance, which matters a lot for a leaf and hardly at all for a stone. It is easy to credit the weight instead.",
+      "actually": "Gravity does pull harder on a heavier object. That object is also harder to speed up, by exactly the same factor. The two effects cancel, so without air resistance every object gains speed at the same rate, about 9.8 m/s every second near Earth's surface.",
+      "source": "Halloun & Hestenes (1985)",
+      "check": {
+        "stem": "Two identical water bottles are dropped together from a balcony. One is full, one is half full. Air resistance is tiny for both. Which lands first?",
+        "options": [
+          { "text": "The full bottle, clearly.", "feedback": "The full bottle is pulled harder, but it also has more mass to accelerate. The two cancel." },
+          { "text": "They land at about the same time.", "correct": true, "feedback": "Yes. Twice the pull on twice the mass gives the same acceleration." },
+          { "text": "The half-full bottle.", "feedback": "Being lighter does not help either. Without significant air resistance, mass drops out of the result." }
+        ]
+      }
+    },
+    "bigger-pushes-harder": {
+      "name": "The bigger or more active object pushes harder",
+      "belief": "In a collision or a push, the heavier, faster or more active object exerts the larger force. Things that are passive, like walls, do not push at all.",
+      "tempting": "The small car ends up crushed and the truck barely dented, so it looks as if the truck hit harder. We judge the forces by the damage.",
+      "actually": "When two objects interact, each exerts a force on the other, and those two forces are always equal in size and opposite in direction. The results differ because the same force acts on very different masses: the small car's velocity changes far more than the truck's.",
+      "source": "Hestenes, Wells & Swackhamer (1992), the 'dominance principle'",
+      "check": {
+        "stem": "A mosquito hits the windscreen of a moving bus. Compare the force of the bus on the mosquito with the force of the mosquito on the bus.",
+        "options": [
+          { "text": "The bus exerts a far larger force.", "feedback": "The outcome is far worse for the mosquito, but the forces are equal. A small force is a catastrophe for a tiny mass and unnoticeable for a bus." },
+          { "text": "The mosquito exerts no force on the bus.", "feedback": "If the bus pushes on the mosquito, the mosquito pushes back on the bus. There is no one-sided force." },
+          { "text": "The two forces are the same size.", "correct": true, "feedback": "Yes. Equal forces, very unequal masses, so very unequal changes in motion." }
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "puck",
+      "stem": "A hockey stick hits a puck. The puck then slides across perfectly smooth ice at a steady speed. While it is sliding, which horizontal forces act on the puck?",
+      "answers": [
+        { "text": "A forward force from the hit, which keeps it moving.", "m": "motion-needs-force" },
+        { "text": "No horizontal force at all.", "correct": true },
+        { "text": "A forward force that is slowly being used up.", "m": "motion-needs-force" }
+      ],
+      "reasons": [
+        { "text": "The stick's force ended when the stick lost contact. With nothing pushing forwards or backwards, the puck keeps its velocity.", "correct": true },
+        { "text": "Anything that is moving must have a force pushing it in the direction it moves.", "m": "motion-needs-force" },
+        { "text": "The hit gave the puck a force, and the puck carries that force along with it.", "m": "motion-needs-force" }
+      ]
+    },
+    {
+      "id": "throw-up",
+      "stem": "You throw a ball straight up. Think about the moment when it has left your hand and is still rising. Ignoring air resistance, which forces act on the ball at that moment?",
+      "answers": [
+        { "text": "Gravity pulling down, and a fading upward force from the throw.", "m": "motion-needs-force" },
+        { "text": "Only an upward force, until the ball reaches the top.", "m": "motion-needs-force" },
+        { "text": "Only gravity, pulling down.", "correct": true }
+      ],
+      "reasons": [
+        { "text": "It is moving upwards, so there must be an upward force that is larger than gravity.", "m": "motion-needs-force" },
+        { "text": "The force of the hand stays in the ball and runs out at the top.", "m": "motion-needs-force" },
+        { "text": "Once the ball leaves the hand, nothing is touching it. Gravity alone acts, which is exactly why the ball slows down.", "correct": true }
+      ]
+    },
+    {
+      "id": "two-balls",
+      "stem": "Two solid metal balls are the same size. One has a mass of 1 kg, the other 5 kg. They are dropped at the same moment from a height of 2 m. What happens?",
+      "answers": [
+        { "text": "They land at about the same time.", "correct": true },
+        { "text": "The 5 kg ball lands clearly first.", "m": "heavier-falls-faster" },
+        { "text": "The 1 kg ball lands clearly first." }
+      ],
+      "reasons": [
+        { "text": "Gravity pulls harder on the heavy ball, so it speeds up more.", "m": "heavier-falls-faster" },
+        { "text": "Gravity pulls on both balls with the same force, so they fall together.", "note": "The forces are not the same: gravity pulls five times harder on the 5 kg ball. The balls fall together because the heavier one is also five times harder to accelerate." },
+        { "text": "The pull on the 5 kg ball is five times larger, but there is five times as much mass to accelerate, so both gain speed at the same rate.", "correct": true },
+        { "text": "The lighter ball is easier to move, so gravity gets it going sooner.", "note": "Being easier to move is cancelled by being pulled less. Neither ball gets a head start." }
+      ]
+    },
+    {
+      "id": "moon-drop",
+      "stem": "An astronaut on the Moon, where there is no air, lets go of a hammer and a feather at the same moment from the same height. What happens?",
+      "answers": [
+        { "text": "The hammer lands first.", "m": "heavier-falls-faster" },
+        { "text": "Neither falls. They float.", "note": "The Moon has gravity, about one sixth of Earth's. Air has nothing to do with it." },
+        { "text": "They land together.", "correct": true }
+      ],
+      "reasons": [
+        { "text": "With no air, the only force is gravity, and gravity gives every mass the same acceleration.", "correct": true },
+        { "text": "Heavier things fall faster whether there is air or not.", "m": "heavier-falls-faster" },
+        { "text": "Without air there is nothing to hold gravity in place, so objects do not fall.", "note": "Gravity comes from mass, not from air. Apollo 15 astronaut David Scott did this experiment on the Moon in 1971 and both objects landed together." }
+      ]
+    },
+    {
+      "id": "truck-car",
+      "stem": "A loaded truck and a small car collide head-on. During the collision, how does the force of the truck on the car compare with the force of the car on the truck?",
+      "answers": [
+        { "text": "The truck's force on the car is larger.", "m": "bigger-pushes-harder" },
+        { "text": "The car's force on the truck is larger." },
+        { "text": "The two forces are the same size.", "correct": true }
+      ],
+      "reasons": [
+        { "text": "The heavier vehicle exerts the larger force.", "m": "bigger-pushes-harder" },
+        { "text": "The forces are equal only because both vehicles were moving. If the car had been parked, the truck would exert more.", "note": "The two forces are equal in every collision, whoever is moving. It does not depend on the speeds.", "m": "bigger-pushes-harder" },
+        { "text": "The two forces are one interaction, equal and opposite. The car is damaged more because the same force changes the motion of its smaller mass far more.", "correct": true }
+      ]
+    },
+    {
+      "id": "skates",
+      "stem": "You stand on roller skates and push against a wall. You roll backwards. Compare the force you exert on the wall with the force the wall exerts on you.",
+      "answers": [
+        { "text": "The wall exerts no force. A wall cannot push.", "m": "bigger-pushes-harder" },
+        { "text": "They are the same size.", "correct": true },
+        { "text": "You exert more, because you are the one pushing.", "m": "bigger-pushes-harder" }
+      ],
+      "reasons": [
+        { "text": "Whoever starts the push exerts the larger force.", "m": "bigger-pushes-harder" },
+        { "text": "Your push on the wall and the wall's push on you are equal and opposite. The wall's push on you is what sends you backwards.", "correct": true },
+        { "text": "A wall is passive. Only living or powered things can exert forces.", "m": "bigger-pushes-harder" }
+      ]
+    }
+  ]
+}

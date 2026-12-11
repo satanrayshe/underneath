@@ -1,0 +1,49 @@
+{
+  "id": "my-set",
+  "title": "Seasons (template)",
+  "audience": "Science, roughly ages 11 to 14",
+  "blurb": "A two-question template. Replace it with your own topic.",
+  "misconceptions": {
+    "closer-in-summer": {
+      "name": "Summer happens when Earth is closer to the Sun",
+      "belief": "Earth's distance from the Sun changes a lot during the year, and it is summer when we are nearest.",
+      "tempting": "Moving closer to a fire makes you warmer, and diagrams of Earth's orbit are often drawn as a stretched oval.",
+      "actually": "Earth's orbit is nearly a circle. Seasons come from the tilt of Earth's axis: the hemisphere tilted towards the Sun gets more direct sunlight and longer days. The two hemispheres have opposite seasons at the same distance from the Sun.",
+      "source": "Add the paper or textbook that documents this idea.",
+      "check": {
+        "stem": "When it is summer in Delhi, what season is it in Sydney?",
+        "options": [
+          { "text": "Summer", "feedback": "If distance caused seasons, the whole planet would share them. It does not." },
+          { "text": "Winter", "correct": true, "feedback": "Yes. Opposite hemispheres are tilted opposite ways." }
+        ]
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "why-summer",
+      "stem": "Why is it warmer in summer than in winter?",
+      "answers": [
+        { "text": "Earth is closer to the Sun in summer.", "m": "closer-in-summer" },
+        { "text": "Your half of Earth is tilted towards the Sun in summer.", "correct": true }
+      ],
+      "reasons": [
+        { "text": "Sunlight hits the tilted-towards half more directly and for more hours each day.", "correct": true },
+        { "text": "The nearer you are to something hot, the hotter you get.", "m": "closer-in-summer" },
+        { "text": "The tilt brings that half of Earth closer to the Sun.", "m": "closer-in-summer", "note": "The tilt changes the angle of the sunlight, not the distance in any way that matters." }
+      ]
+    },
+    {
+      "id": "january",
+      "stem": "Earth is nearest to the Sun in early January. What season is it then in the northern hemisphere?",
+      "answers": [
+        { "text": "Winter", "correct": true },
+        { "text": "Summer", "m": "closer-in-summer" }
+      ],
+      "reasons": [
+        { "text": "Nearest to the Sun must mean the warmest season.", "m": "closer-in-summer" },
+        { "text": "In January the northern hemisphere is tilted away from the Sun, and tilt matters far more than the small change in distance.", "correct": true }
+      ]
+    }
+  ]
+}

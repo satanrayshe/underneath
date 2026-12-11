@@ -1,0 +1,12 @@
+{
+  "name": "underneath",
+  "version": "1.0.0",
+  "description": "Three-tier diagnostics that show what is underneath a right answer",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test"
+  }
+}
